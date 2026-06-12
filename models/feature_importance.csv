@@ -1,0 +1,21 @@
+feature,importance
+num__Age,0.5186817357037476
+num__LoanToIncomeRatio,0.4755902191464388
+num__InterestRate,0.4739565033933669
+num__MonthsEmployed,0.34643169527815143
+cat__EmploymentType_Full-time,0.26265167932468536
+cat__HasCoSigner_Yes,0.1793772822091061
+cat__HasDependents_Yes,0.17804622132729778
+cat__LoanPurpose_Home,0.1760638117071441
+cat__MaritalStatus_Married,0.16811422742440424
+cat__EmploymentType_Unemployed,0.15180642139343628
+cat__AgeGroup_55+,0.14266592569818284
+cat__Education_PhD,0.12048557390841534
+cat__HasMortgage_Yes,0.11964879716964992
+cat__Education_High School,0.11873772715100568
+cat__Education_Master's,0.11454214960444027
+num__CreditScore,0.11024788437950475
+num__NumCreditLines,0.1040894098955459
+cat__HasCoSigner_No,0.0862724150620782
+cat__HasDependents_No,0.08494135417977297
+cat__LoanPurpose_Business,0.08297608320753944
